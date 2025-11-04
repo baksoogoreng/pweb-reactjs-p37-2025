@@ -1,6 +1,6 @@
-# pweb-express-p37-2025
+# pweb-reactjs-p37-2025
 ## Praktikum Pemweb IT 2024
-### Modul 3: IT Literature Shop
+### Modul 4: Website Katalog Perpustakaan Online
 
 **Nama Anggota Kelompok:**
 - Tasya Aulia Darmawan (5027241009)
